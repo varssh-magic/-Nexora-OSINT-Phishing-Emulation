@@ -31,7 +31,6 @@ All activities use a controlled lab environment and synthetic identities.
 | Test Domain | nexora.test |
 | Reconnaissance | SpiderFoot, theHarvester |
 | DNS Tools | dig, nslookup, dnsrecon |
-| Graph Analysis | Maltego |
 | Programming | Python |
 | Email Analysis | Python email parser |
 | Framework | MITRE ATT&CK |
@@ -45,7 +44,6 @@ All activities use a controlled lab environment and synthetic identities.
 - headers/ – Raw email and header analysis
 - reports/ – Final assessment reports
 - scripts/ – Supporting scripts
-- evidence/ – Screenshots and evidence index
 
 ## Methodology
 
